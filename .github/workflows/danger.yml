@@ -20,7 +20,7 @@ concurrency:
 jobs:
   danger:
     name: Run Danger
-    runs-on: macos-latest
+    runs-on: macarm-macos-latest
     steps:
     - name: Checkout the Git repository
       uses: actions/checkout@v4
